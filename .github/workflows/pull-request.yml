@@ -1,0 +1,14 @@
+# Runs when a pull request targets the main branch.
+name: Session 2 - Pull Request Event
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  pull-request-demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show the event
+        run: echo "A pull request targeting the main branch was detected."
