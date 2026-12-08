@@ -1,6 +1,7 @@
-name: Session - Environment Variables
+name: Session 2 - Environment Variables
+
 on:
- workflow_dispatch: 
+  workflow_dispatch:
 
 env:
   COURSE_NAME: GitHub Actions
@@ -9,9 +10,9 @@ jobs:
   show-variables:
     runs-on: ubuntu-latest
     env:
-      session_number: "2"
+      SESSION_NUMBER: "2"
     steps:
-      - name: print environment variables
-        run: 
-          echo "course: $course_name"
-          echo "session: $session_number"
+      - name: Print environment variables
+        run: |
+          echo "Course: $COURSE_NAME"
+          echo "Session: $SESSION_NUMBER"
