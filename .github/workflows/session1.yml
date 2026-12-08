@@ -1,0 +1,12 @@
+# Basic structure of a GitHub Actions workflow.
+name: Session 2 - YAML Basics
+
+on:
+  workflow_dispatch:
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print a welcome message
+        run: echo "Hello! This is my first GitHub Actions workflow."
