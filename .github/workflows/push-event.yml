@@ -1,0 +1,14 @@
+# Runs when code is pushed to the main branch.
+name: Session 2 - Push Event
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  push-demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show the event
+        run: echo "A push event was detected on the main branch."
