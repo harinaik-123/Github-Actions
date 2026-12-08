@@ -1,0 +1,11 @@
+name: Session 2 - Manual Trigger
+
+on:
+  workflow_dispatch:
+
+jobs:
+  manual-demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show a message
+        run: echo "This workflow was started manually."
