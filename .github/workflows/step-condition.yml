@@ -1,0 +1,15 @@
+name: Session 2 - Step Conditions
+
+on:
+  workflow_dispatch:
+
+jobs:
+  condition-demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run the first step
+        run: echo "This step runs normally."
+
+      - name: Run only if previous steps succeeded
+        if: success()
+        run: echo "The previous steps completed successfully."
